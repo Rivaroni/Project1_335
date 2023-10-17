@@ -1,0 +1,3 @@
+containing the sample input files. 
+Use these sample files to run your program to see whether your algorithm implementations work correctly. 
+Have a new line character separating the sample test cases (10) At least 2 must be edge cases.
