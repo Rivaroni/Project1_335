@@ -3,47 +3,46 @@
 
 using namespace std;
 
-struct TimeSlot 
+struct MeetingTime 
 {
-    int start;
-    int end;
+    int startTime;
+    int endTime;
 };
 
-// Function to combine busy schedules
-vector<TimeSlot> mergeSchedules(const vector<vector<TimeSlot>>& busySchedules) 
+// Function to merge busy schedules
+vector<MeetingTime> combineSchedules(const vector<vector<MeetingTime>>& busySchedules) 
 {
     // Implement the combining process here
 }
 
-// Function to find when everyone is free
-vector<TimeSlot> findFreeTimeSlots(const vector<TimeSlot>& mergedSchedule, 
-TimeSlot dailyAvailability, int requiredMeetingDuration) 
+// Function to find when everyone is available
+vector<MeetingTime> findAvailableTimes(const vector<MeetingTime>& mergedSchedule, 
+MeetingTime dailyAvailability, int meetingDuration) 
 {
-    vector<TimeSlot> freeTimeSlots;
+    vector<MeetingTime> availableTimes;
 
-    // Implement the process to find available time slots here
+    // Implement the process to find available meeting times here
 
-    return freeTimeSlots;
+    return availableTimes;
 }
 
 int main() 
 {
-    vector<vector<TimeSlot>> busySchedules; 
-    TimeSlot dailyAvailability;  
-    int requiredMeetingDuration;
+    vector<vector<MeetingTime>> busySchedules; 
+    MeetingTime dailyAvailability;  
+    int meetingDuration;
 
     // Combine busy schedules
-    vector<TimeSlot> mergedSchedule = mergeSchedules(busySchedules);
+    vector<MeetingTime> mergedSchedule = combineSchedules(busySchedules);
 
     // Find available meeting times
-    vector<TimeSlot> availableTimeSlots = findFreeTimeSlots(mergedSchedule, dailyAvailability, requiredMeetingDuration);
+    vector<MeetingTime> availableTimes = findAvailableTimes(mergedSchedule, dailyAvailability, meetingDuration);
 
     // Show the available meeting times
-    for (int i = 0; i < availableTimeSlots.size(); i++) 
+    for (int i = 0; i < availableTimes.size(); i++) 
     {
-        cout << "Available Slot: " << availableTimeSlots[i].start << " - " << availableTimeSlots[i].end << endl;
+        cout << "Available Meeting Time: " << availableTimes[i].startTime << " - " << availableTimes[i].endTime << endl;
     }
-
 
     return 0;
 }
