@@ -7,6 +7,7 @@ struct MeetingTime
 {
     int startTime;
     int endTime;
+    
 };
 
 // Function to merge busy schedules
